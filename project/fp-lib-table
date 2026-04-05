@@ -1,0 +1,3 @@
+(fp_lib_table
+  (lib (name handmade)(type KiCad)(uri ${KIPRJMOD}/KiCad_Parts/footprints/handmade.pretty)(options "")(descr ""))
+)
